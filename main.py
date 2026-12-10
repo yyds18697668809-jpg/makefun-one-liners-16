@@ -1,9 +1,9 @@
-"""One Line for 2027: Bitcoin and AI entry for make.fun.
+"""One Line: The Moon's Review of Earth entry for make.fun.
 import os
 from pathlib import Path
 
-LINE = 'Bitcoin ends 2027 above $100,000: AI agents settling work in BTC on x402 rails meets post-halving supply of 3.125 BTC a block; dead if it closes a week under the Dec 5 low of $40,833.'
-LIMIT = 200
+LINE = 'I pull your tides twice a day, have done for four billion years, and my thanks is twelve footprints, one flag, and poems about my face.'
+LIMIT = 140
 
 
 def main() -> None:
